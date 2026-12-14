@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+release-assets/
+*.xlsx
+*.xls
+*.csv
+*.exe
+*.zip
+build/
+dist/
+.env
+.env.*
